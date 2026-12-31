@@ -35,7 +35,7 @@
     <div class="booking">
         <h1>Booking Online Now</h1>
         <p>Please fill out this form with the required information</p>
-        <form action="">
+        <form action="" id="booking-form" onsubmit="alert('Booked successfully! \nEnjoy your journey')">
             <fieldset>
                 <label>First Name: *
                     <input type="text" class="data" name="firstname" placeholder="Enter first name" required /></label>
@@ -88,11 +88,12 @@
                     <textarea name="additional" rows="5" cols="30" placeholder="Your message ..."></textarea>
                 </label>
             </fieldset>
-            <input type="submit" value="Submit" ONCLICK="alert('Booked successfully! \nEnjoy your journey')" class="submit-btn" />
+            <input type="submit" value="Submit" class="submit-btn" />
            
         </form>
     </div>
        
+    <script type="module" src="./assets/js/booking-dates.mjs"></script>
 </body>
 
 <!-- Footer -->
